@@ -38,21 +38,26 @@ I enjoy exploring new technologies, developing practical applications, and stren
 ## 📂 Projects
 
 Here are some projects I've worked on:
+### 1. 📚 Campus Connect
+A project that focuses on the issues in campus and help students to make complaints.
+**Focus:** Application development and management workflows.
 
-### 1. 📚 Library Management System
+🔗 [View Repository](https://github.com/keerthanasanga/CampusConnect)
+
+### 2. 📚 Library Management System
 A project focused on simplifying library operations and managing library-related information.
 
 **Focus:** Application development and management workflows.
 
 🔗 [View Repository](https://github.com/keerthanasanga/Library_Management)
 
-### 2. 🎮 todo app
+### 3. 🎮 todo app
 A classic Todo app for the Students to organize their daily routine works and to track their progress.
 **Focus:** Track daily routine works.
 
 🔗 [View Repository](https://github.com/keerthanasanga/todo-app)
 
-### 3. 📄 Resume Craft
+### 4. 📄 Resume Craft
 A resume-building project designed to help users create and organize their professional resumes.
 
 **Focus:** Web development and user interface design.
